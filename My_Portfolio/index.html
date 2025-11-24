@@ -1,0 +1,247 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allyah Casey Espino - Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="script.js" defer></script>
+
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"> 
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+</head>
+
+<body>
+
+ <!-- NAVIGATION -->
+<nav>
+  <a href="#home" class="logo">allyah.casey</a>
+  <ul>
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#about">ABOUT</a></li>
+    <li><a href="#skills">SKILLS</a></li>
+    <li><a href="#portfolio">PORTFOLIO</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home" class="home-section" data-aos="fade">
+  <img src="images/Keysi.jpg.jfif" alt="Your Photo" class="home-img" />
+
+  <div class="home-text">
+<h1 class="typing-text">
+  <span class="normal">Hello, </span>
+  <span class="bold">I'm Allyah!</span>
+</h1>
+    <h3>GRAPHIC DESIGNER</h3>
+    <p>Designing visuals that captivate, communicate, and inspire.</p>
+    <div class="line"></div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="social-icons">
+      <a href="mailto:casey.espino20@gmail.com" class="icon-circle">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <a href="https://www.facebook.com/spncsy" target="_blank" class="icon-circle">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+
+      <a href="https://github.com/caseyespino20-lgtm" target="_blank" class="icon-circle">
+        <i class="fa-brands fa-github"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- ABOUT SECTION -->
+<section id="about" data-aos="fade">
+  <h1>About Me</h1>
+  <p class="intro">Hi! I’m <span class="name">Allyah Casey Espino</span></p>
+
+  <p class="description">
+    A creative graphic designer who loves turning ideas into visually compelling designs. I’m inspired by everyday life, photography, and the way visuals can tell stories and evoke emotions.
+  </p>
+
+  <p class="education">
+    <strong>Education & Experience:</strong>
+    • Bachelor’s degree in Information Technology (BSIT)<br>
+    • Experienced in creating posters, social media graphics, pubmats, and digital designs<br>
+  </p>
+
+  <p class="philosophy">
+    I believe design is about blending creativity with purpose, turning concepts into visuals that inspire and engage. I enjoy experimenting with colors, layouts, and typography to produce designs that leave a lasting impression.
+  </p>
+
+<div class="button-right">
+  <button id="openVideoBtn">
+    <i class="fa-solid fa-play"></i> 
+  </button>
+</div>
+
+<!-- Modal -->
+<div id="videoModal">
+  <span class="close-btn">&times;</span>
+
+  <video id="myVideo" controls>
+    <source src="video/AboutMe.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+</div>
+
+</section>
+
+  <!-- SKILLS SECTION -->
+<section id="skills" data-aos="fade">
+
+    <h1 class="skills-title">What I can do</h1>
+
+    <div class="skills-grid">
+
+        <div class="skill-circle">
+            <div class="skilss-circle">
+                <img src="images/html.png" alt="HTML">
+            </div>
+            <p class="skill-label">HTML</p>
+        </div>
+
+        <div class="skill-item">
+            <div class="skilss-circle">
+                <img src="images/css.png" alt="CSS">
+            </div>
+            <p class="skill-label">CSS</p>
+        </div>
+
+        <div class="skill-item">
+            <div class="skilss-circle">
+                <img src="images/javascript.png" alt="JavaScript">
+            </div>
+            <p class="skill-label">JAVASCRIPT</p>
+        </div>
+
+        <div class="skill-item">
+            <div class="skilss-circle">
+                <img src="images/figma.png" alt="Figma">
+            </div>
+            <p class="skill-label">FIGMA</p>
+        </div>
+
+        <div class="skill-item">
+            <div class="skilss-circle">
+                <img src="images/canva.png" alt="Canva">
+            </div>
+            <p class="skill-label">CANVA</p>
+        </div>
+
+        <div class="skill-item">
+            <div class="skilss-circle">
+                <img src="images/photoshop.png" alt="Photoshop">
+            </div>
+            <p class="skill-label">PHOTOSHOP</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+ <section id="portfolio" data-aos="fade">
+  <h1>Welcome to my Projects!</h1>
+  <p class="portfolio-description">
+    Here, you’ll find a selection of my best work, from posters and social media graphics to pubmats and photography projects.
+  </p>
+
+  <div class="portfolio-boxes">
+    <div class="portfolio-box">
+      <img src="images/brand_design.jpg" class="preview-img" onclick="openPortfolioModal(this)">
+      <h2>Brand Design</h2>
+      <p>Crafted a cohesive visual identity that reflects the brand’s personality through logo design, colors, and consistent graphic elements.</p>
+    </div>
+
+    <div class="portfolio-box">
+      <img src="images/digital_marketing.png" class="preview-img" onclick="openPortfolioModal(this)">
+      <h2>Digital Marketing</h2>
+      <p>Designed engaging social media and campaign materials to boost online visibility and audience interaction.</p>
+    </div>
+
+    <div class="portfolio-box">
+      <img src="images/typography.png" class="preview-img" onclick="openPortfolioModal(this)">
+      <h2>Typography</h2>
+      <p>Created visually balanced typographic layouts.Created a visually balanced typographic layout that highlights hierarchy, readability, and creative expression.</p>
+    </div>
+  </div>
+</section>
+
+<div id="modal" class="modal">
+  <span class="close" onclick="closePortfolioModal()">&times;</span>
+  <img class="modal-content" id="modal-img">
+  <div id="modal-caption" class="modal-caption"></div>
+</div>
+
+<!-- CONTACT -->
+  <section id="contact" data-aos="fade">
+    <h1>Get in Touch</h1>
+
+<p class="contact-description">
+    I’d love to hear from you! Whether it’s a project collaboration, freelance opportunity, or just to say hi, feel free to reach out.
+</p>
+
+    <div class="contact-container">
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-circle">
+                    <img src="images/phone.png" alt="Phone">
+                </div>
+                <p>0993 398 2800</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-circle">
+                    <img src="images/email.png" alt="Email">
+                </div>
+                <p>casey.espino20@gmail.com</p>
+            </div>
+            <div class="contact-item">
+                <div class="contact-circle">
+                    <img src="images/location.png" alt="Location">
+                </div>
+                <p>Calamba City, Laguna</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Allyah Casey Espino</p>
+  </footer>
+
+<script defer>
+    document.addEventListener("DOMContentLoaded", () => {
+      AOS.init({
+        duration: 1800, 
+        once: false     
+      });
+    });
+  </script>
+
+  </body>
+</html>
